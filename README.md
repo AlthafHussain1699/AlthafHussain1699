@@ -1,106 +1,16 @@
-```markdown
-<!--
-  README template — replace placeholders like <YOUR_NAME> and links with your real info.
-  Quick tips:
-  - Keep the top section short and punchy.
-  - Replace project placeholders with repo links (e.g., https://github.com/your-username/repo).
-  - Remove sections you don't want, or reorder them as needed.
--->
+<h1 align="center">Hi 👋, I'm Mohammed Althaf Hussain</h1>
+<h3 align="center">A passionate backend developer from India</h3>
 
-# Hi there 👋 I'm <YOUR NAME>  
-_A concise tagline — e.g. "Full‑stack engineer, open source enthusiast, and lifelong learner."_
+- 📫 How to reach me **althafhussain1699@gmail.com**
 
-[![Website Badge](https://img.shields.io/badge/website-YourSite-blue)](#) [![Email Badge](https://img.shields.io/badge/email-you@domain.com-red)](#) [![LinkedIn](https://img.shields.io/badge/linkedin-Profile-0A66C2)](#) [![Twitter](https://img.shields.io/badge/twitter-@yourhandle-1DA1F2)](#)
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/mohammed-althaf-hussain-shaik-981326232" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohammed-althaf-hussain-shaik-981326232" height="30" width="40" /></a>
+<a href="https://www.codechef.com/users/althafhussain7" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="althafhussain7" height="30" width="40" /></a>
+<a href="https://codeforces.com/profile/althaf_hussain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="althaf_hussain" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/althafhussain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="althafhussain" height="30" width="40" /></a>
+<a href="https://auth.geeksforgeeks.org/user/althafhusbtt2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="althafhusbtt2" height="30" width="40" /></a>
+</p>
 
----
-
-## About me
-I build elegant, reliable software that people love to use. I enjoy working across the stack — converting ideas into fast, maintainable systems and delightful user interfaces. Outside of code, I love reading, photography, and contributing to open source.
-
-- 🔭 I’m currently working on: <Current Project / Company>
-- 🌱 I’m learning: <Technologies you’re learning>
-- 👯 I’m looking to collaborate on: <Types of projects>
-- 💬 Ask me about: <Topics you enjoy discussing>
-- 📫 How to reach me: [you@domain.com](mailto:you@domain.com)
-- ⚡ Fun fact: <One-sentence fun fact>
-
----
-
-## Core skills
-- Languages: JavaScript/TypeScript, Python, Go, Java
-- Frontend: React, Next.js, Tailwind CSS
-- Backend: Node.js, Express, FastAPI, gRPC
-- Cloud & DevOps: AWS, Docker, Kubernetes, GitHub Actions
-- Data & Testing: PostgreSQL, Redis, Jest, Playwright
-- Tools: VS Code, Git, Terraform, Figma
-
-> Tip: Swap these with your top 6–10 skills and add or remove categories needed.
-
----
-
-## Featured projects
-Here are a few projects I'm proud of — click the names to explore the repo, demo, or live site.
-
-- [Project One](#) — Short, one-line description explaining impact or tech (e.g., "Realtime collaboration tool built with Next.js and WebSockets").
-- [Project Two](#) — Short description and primary technologies used.
-- [Project Three](#) — Short description with any notable metrics or users.
-- [Open Source Contributions](#) — Brief note about OSS work and links to important PRs.
-
-Want these as pinned repos on your profile? Tell me which repos and I’ll format each entry with badges, demo links and short highlights.
-
----
-
-## How I work
-- I write clear, well-tested code and favor simplicity.
-- I prefer small, iterative releases and strong automated CI.
-- I value thoughtful code reviews and documentation-first design.
-
----
-
-## What I bring to a team
-- Rapid prototyping: move ideas from concept to working demo fast.
-- System thinking: design maintainable architectures that scale.
-- Mentorship: I enjoy helping teammates grow through pair programming and reviews.
-
----
-
-## GitHub Stats & Activity
-<!-- Replace with your username in the images below -->
-[![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=<YOUR_GITHUB_USERNAME>&show_icons=true&theme=radical)](#)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_GITHUB_USERNAME>&layout=compact&theme=radical)](#)
-
-> If you'd prefer a different card style or theme (dark/light/transparent), tell me which and I’ll switch them.
-
----
-
-## Blog & Talks
-- Recent blog post: [Title of latest post](#) — one-line summary
-- Talk: "Talk Title" at Event — [slides](#) • [video](#)
-
----
-
-## Get in touch
-I love connecting with fellow developers, maintainers, and hiring teams.
-
-- Email: [you@domain.com](mailto:you@domain.com)
-- LinkedIn: [Your Profile](#)
-- Twitter: [@yourhandle](#)
-- Personal site: [yourdomain.com](#)
-
----
-
-## Support / Hire
-If you'd like to support my open-source work or hire me for freelancing/consulting:
-- Sponsor: [GitHub Sponsors](#) / [Patreon](#)
-- Available for: Full-time, Contract, Freelance (choose one)
-
----
-
-## License
-This README template is available under the [CC0-1.0 License](https://creativecommons.org/publicdomain/zero/1.0/). Feel free to reuse and adapt.
-
----
-
-Thanks for visiting — let's build something great together 🚀
-```
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
